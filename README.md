@@ -4,7 +4,7 @@ PiNAS Display 是一个运行在 Linux 单板机上的 SPI 屏幕信息显示程
 
 ## 支持的板卡
 
-当前提供 `rpi5`、`rock5c`、`rock4d`、`rock2a`、`rpi5-nas` 配置，文件位于 `examples/config.<board>.py`。
+当前提供 `rpi5`、`rock5a`、`rock5c`、`rock4d`、`rock3a`、`rock2a`、`rpi5-nas` 配置，文件位于 `examples/config.<board>.py`。
 
 ## 安装
 
